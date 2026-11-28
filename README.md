@@ -2,7 +2,15 @@
 
 **1 assets from [OpenGameArt](https://opengameart.org), dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use them in any game, free or paid, and change them however you like; no credit is needed.
 
-**This repository is filling itself.** Its [update workflow](.github/workflows/update.yml) is downloading the files from [OpenGameArt](https://opengameart.org); the list of assets with pictures appears here when it is done.
+2D art from OpenGameArt entries licensed CC0 (some also offer other licences; CC0 is the one that applies here). 2.1 GB in all.
+
+This is a copy kept by [zuujis-cc0](https://github.com/zuujis-cc0) so game makers can take single files from GitHub. It is not made by or affiliated with OpenGameArt: the originals, often in more formats and higher resolutions, are on [opengameart.org](https://opengameart.org). If they help you, consider [supporting OpenGameArt](https://opengameart.org/content/faq).
+
+Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. More free assets: [the Zuujis collection](https://github.com/zuujis-cc0/free-game-assets#readme).
+
+| | | | |
+| :-: | :-: | :-: | :-: |
+| <a href="doom-komato-security-with-and-without-hatchet-2838"><img src="previews/doom-komato-security-with-and-without-hatchet-2838.gif" width="160" alt="Doom Komato security with and without hatchet 28/38"></a><br><b><a href="doom-komato-security-with-and-without-hatchet-2838">Doom Komato security with and without hatchet 28/38</a></b><br><sub>by Puffolotti · <a href="https://opengameart.org/content/doom-komato-security-with-and-without-hatchet-2838">source</a></sub> |  |  |  |
 
 ---
 
